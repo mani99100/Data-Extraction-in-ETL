@@ -1,0 +1,97 @@
+Assignment: Data Extraction in ETL
+
+Question 1: Describe different types of data sources used in ETL with suitable examples.
+
+>	Databases : Example – Customer records in MySQL, product catalog in MongoDB.
+
+>	Flat Files: CSV logs, Excel spreadsheets for HR attendance.
+
+>	APIs: Real-time data from Salesforce CRM or Twitter feeds.
+
+>	Web Data: Scraped e-commerce prices, clickstream logs.
+
+>	IoT Devices: Sensor readings from smart meters.
+
+>	Enterprise Applications: ERP systems like SAP, HRMS tools.
+
+
+Question 2: What is data extraction? Explain its role in the ETL pipeline.
+
+
+>	Definition: Data extraction is the process of retrieving raw data from multiple sources.
+
+>	Role: It is the first step in ETL. Without accurate extraction, transformation and loading cannot be performed.
+
+>	Purpose: Ensures data is available, consistent, and ready for transformation into meaningful insights.
+
+
+Question 3: Explain the difference between CSV and Excel in terms of extraction and ETL usage.
+
+>	CSV files are plain text files where values are separated by commas. They are lightweight, easy to process, 
+	and suitable for handling large datasets. Extraction from CSV is faster because the structure is simple and consistent. 
+	CSV is commonly used for log files, system exports, and data exchange between applications.
+
+>	Excel files are binary or structured files that can contain multiple sheets, formulas, and formatting. 
+	Extracting data from Excel requires specialized libraries or connectors, which makes the process slower compared to CSV. 
+	Excel is more suitable for business reports, HR records, and scenarios where formatting and calculations are important, 
+	but it is less efficient for very large datasets.
+
+Question 4: Explain the steps involved in extracting data from a relational database.
+
+
+>	Connect using drivers (ODBC/JDBC).
+
+>	Authenticate with credentials.
+
+>	Query using SQL (SELECT statements).
+
+>	Fetch Results into staging area.
+
+>	Validate for completeness and accuracy.
+
+>	Store for transformation.
+
+Question 5: Explain three common challenges faced during data extraction.
+
+>	Data Quality Issues: Missing, duplicate, or inconsistent records.
+
+>	Performance Bottlenecks: Large datasets slow down queries.
+
+>	Schema Changes: Source system updates break extraction logic.
+
+
+Question 6: What are APIs? Explain how APIs help in real-time data extraction.
+
+>	APIs (Application Programming Interfaces): Allow systems to communicate and exchange data.
+
+>	Role in Extraction: Enable real-time data retrieval without manual exports.
+
+>	Example: Using REST API to pull live sales data from Shopify into ETL pipeline.
+
+
+Question 7: Why are databases preferred for enterprise-level data extraction?
+
+>	Structured & Reliable: Consistent schema ensures accuracy.
+
+>	Scalable: Can handle millions of records efficiently.
+
+>	Optimized Queries: Indexing improves speed.
+
+>	Security: Built-in access controls and compliance features.
+
+
+Question 8: What steps should an ETL developer take when extracting data from large CSV files (1GB+)?
+
+>	Use chunking (split into smaller batches).
+
+>	Apply parallel processing for speed.
+
+>	Compress files (gzip) before transfer.
+
+>	Validate integrity after extraction.
+
+>	Use specialized ETL tools (Talend, Informatica, SSIS).
+
+
+
+
